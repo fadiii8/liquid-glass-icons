@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="app_title">Liquid Glass</string>
+    <string name="loading">Loading icons...</string>
+    <string name="search_hint">Search apps</string>
+    <string name="export">Export all icons</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="wallpaper_message">Paint the aurora backdrop at screen size and set it as your wallpaper?</string>
+    <string name="wallpaper_set">Set wallpaper</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+</resources>
